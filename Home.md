@@ -10,4 +10,7 @@ Technique of this project:
 1. DDD and micro service architecture
 2. Cloud
 3. Serverless
-4.  
+
+
+Develop plan:
+> 
